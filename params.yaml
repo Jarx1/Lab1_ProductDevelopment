@@ -1,0 +1,12 @@
+data:
+  filepath: "data/dataset_v2.csv"
+
+preprocess:
+  test_size: 0.2
+  random_state: 42
+
+train:
+  estimators:
+    - "linear_regression"
+    - "random_forest"
+    - "gradient_boosting"
